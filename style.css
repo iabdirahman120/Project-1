@@ -1,0 +1,21 @@
+body {
+    background: lightblue;
+    display:flex
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+  width: 80%;
+  display: flex;
+}
+
+.left_side {
+  width: 50%;
+  background-color: white;
+}
+
+.right_side {
+  width: 50%;
+  background-color: lightgray;
+}
